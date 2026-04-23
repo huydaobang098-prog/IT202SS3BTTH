@@ -32,3 +32,10 @@ WHERE Size IS NULL OR Price < 0;
 
 
 SELECT * FROM products;
+
+SELECT ProductName, Size
+FROM products;
+
+SELECT *
+FROM products
+WHERE Price > 300000;
